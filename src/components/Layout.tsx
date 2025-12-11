@@ -31,8 +31,6 @@ export default function Layout({ children }: LayoutProps) {
           <nav className="flex items-center space-x-8">
             {isAuthenticated && (
               <>
-                <ThemeToggle />
-
                 <a
                   href="/"
                   className="text-gray-700 hover:text-orange-500 transition-colors"
