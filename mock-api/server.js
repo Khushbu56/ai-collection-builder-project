@@ -113,8 +113,8 @@ app.post('/api/auth/login', async (req, res) => {
     console.log('User authenticated: test@example.com')
     return res.json({
       id: '1',
-      email: 'test@example.com',
-      name: 'Molly',
+      email: 'demo@example.com',
+      name: 'User',
     })
   }
 

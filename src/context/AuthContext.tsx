@@ -68,7 +68,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
     // Fallback: Local validation for demo credentials
     const validCredentials: Record<string, { password: string; name: string }> = {
-      'test@example.com': { password: 'password123', name: 'Molly' },
       'demo@example.com': { password: 'demo123', name: 'Demo User' },
       'user@example.com': { password: 'user123', name: 'User' },
     }
